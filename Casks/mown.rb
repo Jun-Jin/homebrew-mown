@@ -1,6 +1,6 @@
 cask "mown" do
-  version "0.5.6"
-  sha256 "ea9af9a061b12c70e1df617143d9d7fde2eb3c8d21151733930fa108c8a44ac3"
+  version "0.5.7"
+  sha256 "69a68e4d3cd1538989ed47344b73ef91b65260c1022455e61a07eed8d490da06"
 
   url "https://github.com/Jun-Jin/Mown/releases/download/v#{version}/Mown-#{version}.zip"
   name "Mown"
